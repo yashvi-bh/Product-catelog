@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rosegold: #B76E79;
+  --color-cream: #FFF8F3;
+  --color-beige: #E9DCC9;
+  --color-darkbrown: #4A3F35;
+  
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-inter);
+}
+
+:root {
+  --background: #FFF8F3;
+  --foreground: #4A3F35;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* Luxury visual accents */
+.luxury-heading {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+
+/* Glassmorphic elements mapped to jewelry theme */
+.glass-panel {
+  background: rgba(255, 248, 243, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(233, 220, 201, 0.4);
+}
